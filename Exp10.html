@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-commerce Navbar</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial;
+        }
+
+        .navbar {
+            background-color: black;
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .menu {
+            display: flex;
+            list-style: none;
+        }
+
+        .menu li {
+            margin: 0 15px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .buttons button {
+            padding: 8px 12px;
+            margin-left: 5px;
+        }
+
+        .menu-icon {
+            display: none;
+            font-size: 25px;
+            cursor: pointer;
+        }
+
+        #check {
+            display: none;
+        }
+
+        @media screen and (max-width: 768px) {
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .menu-icon {
+                display: block;
+            }
+
+            .menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+            }
+
+            .menu li {
+                padding: 12px;
+            }
+
+            #check:checked ~ .menu {
+                display: flex;
+            }
+
+            .buttons {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <div class="logo">MyShop</div>
+
+    <input type="checkbox" id="check">
+
+    <label for="check" class="menu-icon">&#9776;</label>
+
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="buttons">
+        <button>Cart</button>
+        <button>Login</button>
+    </div>
+
+</div>
+
+</body>
+</html>
